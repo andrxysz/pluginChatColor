@@ -22,8 +22,10 @@ public final class pluginchatcolor extends JavaPlugin implements Listener {
 
     @EventHandler
     public void playerchat(AsyncPlayerChatEvent event) {
-        String pmsg = event.getMessage();
-        String pmsgColor = ChatColor.translateAlternateColorCodes('&', pmsg);
-        event.setMessage(pmsgColor);
+        if (event.getPlayer().hasPermission("chat.color")) {
+            String pmsg = event.getMessage();
+            String pmsgColor = ChatColor.translateAlternateColorCodes('&', pmsg);
+            event.setMessage(pmsgColor);
+        }
     }
 }
