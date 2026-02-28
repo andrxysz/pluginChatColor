@@ -1,0 +1,3 @@
+name: pluginChatColor
+version: '${project.version}'
+main: br.plugins.pluginchatcolor
